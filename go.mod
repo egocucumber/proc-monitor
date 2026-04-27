@@ -1,3 +1,3 @@
-module github.com/yourusername/proc-monitor
+module github.com/egocucumber/proc-monitor
 
 go 1.22
